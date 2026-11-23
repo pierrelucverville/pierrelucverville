@@ -8,8 +8,8 @@ Mes recherches portent sur :
 
 - la médiatisation de l'art 
 - la configuration de l’œuvre  
-- la créativité artificielle  
-- les systèmes génératifs  
+- informatique musicale  
+- les systèmes méta-génératifs  
 
 🌐 Site : https://www.pierrelucverville.com  
 📍 Canada
